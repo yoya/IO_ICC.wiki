@@ -19,7 +19,7 @@
 | プロパティ | 内容 |
 |---|---|
 | `_iccdata` | `parse()` に渡したデータ |
-| `_header` | ヘッダ ([[設計|Design]] の「ヘッダ」) |
+| `_header` | ヘッダ ([設計](https://github.com/yoya/IO_ICC/wiki/Design) の「ヘッダ」) |
 | `_tagTable` | タグ表 (`['Signature', 'Offset', 'Size']` の配列) |
 | `_tags` | `IO_ICC_Tag` の配列 |
 | `IO_ICC::HEADER_SIZE` | 128 |
