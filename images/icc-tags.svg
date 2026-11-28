@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" width="780" height="330" font-family="sans-serif" font-size="12">
+  <rect width="780" height="330" fill="#fff"/>
+  <text x="20" y="26" font-size="15" font-weight="bold" fill="#222">タグのデータの例: XYZ 型 (wtpt) と curv 型 (rTRC など)</text>
+  <text x="20" y="46" fill="#666" font-size="11">どの型も先頭 4 バイトが型のシグネチャ、次の 4 バイトが予約 (0)。数字はタグのデータの先頭からの位置</text>
+  <!-- XYZ -->
+  <text x="20" y="72" font-weight="bold" fill="#222">wtpt (位置 2928、20 バイト)</text>
+  <g stroke="#333">
+    <rect x="20" y="82" width="100" height="40" fill="#ffe2b8"/>
+    <rect x="120" y="82" width="100" height="40" fill="#e8e8e8"/>
+    <rect x="220" y="82" width="120" height="40" fill="#cfe3ff"/>
+    <rect x="340" y="82" width="120" height="40" fill="#cfe3ff"/>
+    <rect x="460" y="82" width="120" height="40" fill="#cfe3ff"/>
+  </g>
+  <g text-anchor="middle" fill="#222">
+    <text x="70" y="99">型</text><text x="70" y="115" font-family="monospace" xml:space="preserve">'XYZ '</text>
+    <text x="170" y="99">予約</text><text x="170" y="115" font-family="monospace">00 00 00 00</text>
+    <text x="280" y="99">X</text><text x="280" y="115" font-family="monospace">00 00 f6 d6</text>
+    <text x="400" y="99">Y</text><text x="400" y="115" font-family="monospace">00 01 00 00</text>
+    <text x="520" y="99">Z</text><text x="520" y="115" font-family="monospace">00 00 d3 2d</text>
+  </g>
+  <g fill="#666" font-size="11" text-anchor="middle">
+    <text x="20" y="136">0</text><text x="120" y="136">4</text><text x="220" y="136">8</text><text x="340" y="136">12</text><text x="460" y="136">16</text><text x="580" y="136">20</text>
+  </g>
+  <g font-size="12" fill="#333">
+    <text x="600" y="99">s15Fixed16:</text>
+    <text x="600" y="115">値 ÷ 65536</text>
+    <text x="20" y="156">0xf6d6 = 63190 → 63190 / 65536 = 0.9642、0x00010000 → 1.0、0xd32d = 54061 → 0.8249 (D50 の白)</text>
+  </g>
+  <!-- curv -->
+  <text x="20" y="196" font-weight="bold" fill="#222">rTRC / gTRC / bTRC (位置 468、2060 バイト)</text>
+  <g stroke="#333">
+    <rect x="20" y="206" width="100" height="40" fill="#ffe2b8"/>
+    <rect x="120" y="206" width="100" height="40" fill="#e8e8e8"/>
+    <rect x="220" y="206" width="120" height="40" fill="#d6f0d0"/>
+    <rect x="340" y="206" width="60" height="40" fill="#fff6cc"/>
+    <rect x="400" y="206" width="60" height="40" fill="#fff6cc"/>
+    <rect x="460" y="206" width="120" height="40" fill="#fff6cc" stroke-dasharray="4 3"/>
+  </g>
+  <g text-anchor="middle" fill="#222">
+    <text x="70" y="223">型</text><text x="70" y="239" font-family="monospace">curv</text>
+    <text x="170" y="223">予約</text><text x="170" y="239" font-family="monospace">00 00 00 00</text>
+    <text x="280" y="223">点の数 n</text><text x="280" y="239" font-family="monospace">00 00 04 00</text>
+    <text x="370" y="223">[0]</text><text x="370" y="239" font-family="monospace">00 00</text>
+    <text x="430" y="223">[1]</text><text x="430" y="239" font-family="monospace">00 05</text>
+    <text x="520" y="231">… 2 × n バイト</text>
+  </g>
+  <g fill="#666" font-size="11" text-anchor="middle">
+    <text x="20" y="260">0</text><text x="120" y="260">4</text><text x="220" y="260">8</text><text x="340" y="260">12</text><text x="580" y="260">12+2n</text>
+  </g>
+  <g font-size="12" fill="#333">
+    <text x="20" y="286">n = 0x400 = 1024。0〜65535 の値の表で、入力 0.0〜1.0 を等間隔に区切った点の出力。12 + 2 × 1024 = 2060 バイト</text>
+    <text x="20" y="306">n = 0 なら恒等 (そのまま)、n = 1 なら続く 2 バイトがガンマ値 (u8Fixed8: 値 ÷ 256。0x0233 なら 2.2)</text>
+  </g>
+</svg>

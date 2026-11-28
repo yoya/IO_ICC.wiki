@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 400" width="780" height="400" font-family="sans-serif" font-size="11">
+  <rect width="780" height="400" fill="#fff"/>
+  <text x="20" y="26" font-size="15" font-weight="bold" fill="#222">ヘッダ (128 バイト) のバイト配置</text>
+  <text x="20" y="46" fill="#666">1 バイト = 11 ピクセル。数字はファイルの先頭からの位置。整数はビッグエンディアン</text>
+  <!-- row 1: 0..63, x = 20 + 11*b -->
+  <g stroke="#333" stroke-width="1">
+    <rect x="20"  y="60" width="44" height="40" fill="#cfe3ff"/>
+    <rect x="64"  y="60" width="44" height="40" fill="#e8e8e8"/>
+    <rect x="108" y="60" width="44" height="40" fill="#ffe2b8"/>
+    <rect x="152" y="60" width="44" height="40" fill="#d6f0d0"/>
+    <rect x="196" y="60" width="44" height="40" fill="#d6f0d0"/>
+    <rect x="240" y="60" width="44" height="40" fill="#d6f0d0"/>
+    <rect x="284" y="60" width="132" height="40" fill="#fff6cc"/>
+    <rect x="416" y="60" width="44" height="40" fill="#cfe3ff"/>
+    <rect x="460" y="60" width="44" height="40" fill="#e8e8e8"/>
+    <rect x="504" y="60" width="44" height="40" fill="#eadcff"/>
+    <rect x="548" y="60" width="44" height="40" fill="#e8e8e8"/>
+    <rect x="592" y="60" width="44" height="40" fill="#e8e8e8"/>
+    <rect x="636" y="60" width="88" height="40" fill="#eadcff"/>
+  </g>
+  <g fill="#222" text-anchor="middle">
+    <text x="42" y="77">大きさ</text><text x="42" y="93" font-family="monospace">0be8</text>
+    <text x="86" y="77">CMM</text><text x="86" y="93" font-family="monospace">0</text>
+    <text x="130" y="77">版</text><text x="130" y="93" font-family="monospace">0200…</text>
+    <text x="174" y="77">クラス</text><text x="174" y="93" font-family="monospace">mntr</text>
+    <text x="218" y="77">色空間</text><text x="218" y="93" font-family="monospace">RGB</text>
+    <text x="262" y="77">PCS</text><text x="262" y="93" font-family="monospace">XYZ</text>
+    <text x="350" y="77">作成日時 (年月日時分秒)</text><text x="350" y="93" font-family="monospace">2009 3 27 21 36 31</text>
+    <text x="438" y="77">署名</text><text x="438" y="93" font-family="monospace">acsp</text>
+    <text x="482" y="77">OS</text><text x="482" y="93" font-family="monospace">0</text>
+    <text x="526" y="77">フラグ</text><text x="526" y="93" font-family="monospace">0</text>
+    <text x="570" y="77">製造者</text><text x="570" y="93" font-family="monospace">0</text>
+    <text x="614" y="77">機種</text><text x="614" y="93" font-family="monospace">0</text>
+    <text x="680" y="77">機器の属性</text><text x="680" y="93">上位 = 1</text>
+  </g>
+  <g fill="#666" text-anchor="middle">
+    <text x="20" y="114">0</text><text x="64" y="114">4</text><text x="108" y="114">8</text><text x="152" y="114">12</text>
+    <text x="196" y="114">16</text><text x="240" y="114">20</text><text x="284" y="114">24</text><text x="416" y="114">36</text>
+    <text x="460" y="114">40</text><text x="504" y="114">44</text><text x="548" y="114">48</text><text x="592" y="114">52</text>
+    <text x="636" y="114">56</text><text x="724" y="114">64</text>
+  </g>
+  <!-- row 2: 64..127, x = 20 + 11*(b-64) -->
+  <g stroke="#333" stroke-width="1">
+    <rect x="20"  y="134" width="44" height="40" fill="#eadcff"/>
+    <rect x="64"  y="134" width="132" height="40" fill="#fff6cc"/>
+    <rect x="196" y="134" width="44" height="40" fill="#e8e8e8"/>
+    <rect x="240" y="134" width="176" height="40" fill="#ffe2e2"/>
+    <rect x="416" y="134" width="308" height="40" fill="#f4f4f4" stroke-dasharray="4 3"/>
+  </g>
+  <g fill="#222" text-anchor="middle">
+    <text x="42" y="151">意図</text><text x="42" y="167" font-family="monospace">0</text>
+    <text x="130" y="151">PCS の白色点 (XYZ)</text><text x="130" y="167" font-family="monospace">0.9642 1.0 0.8249</text>
+    <text x="218" y="151">作成者</text><text x="218" y="167" font-family="monospace">0</text>
+    <text x="328" y="151">Profile ID (MD5)</text><text x="328" y="167" font-family="monospace">12e2c7e9 … 9c6f26ed</text>
+    <text x="570" y="159">予約 (0)</text>
+  </g>
+  <g fill="#666" text-anchor="middle">
+    <text x="20" y="188">64</text><text x="64" y="188">68</text><text x="196" y="188">80</text><text x="240" y="188">84</text>
+    <text x="416" y="188">100</text><text x="724" y="188">128</text>
+  </g>
+  <!-- version BCD -->
+  <text x="20" y="228" font-size="13" font-weight="bold" fill="#222">版 (位置 8〜11) は BCD</text>
+  <g stroke="#333">
+    <rect x="20" y="240" width="120" height="28" fill="#ffe2b8"/>
+    <rect x="140" y="240" width="90" height="28" fill="#fff6cc"/>
+    <rect x="230" y="240" width="90" height="28" fill="#d6f0d0"/>
+    <rect x="320" y="240" width="100" height="28" fill="#e8e8e8"/>
+  </g>
+  <g text-anchor="middle" fill="#222" font-size="12">
+    <text x="80" y="259" font-family="monospace">0000 0100</text>
+    <text x="185" y="259" font-family="monospace">0010</text>
+    <text x="275" y="259" font-family="monospace">0000</text>
+    <text x="370" y="259" font-family="monospace">00 00</text>
+    <text x="80" y="286">メジャー = 4</text>
+    <text x="185" y="286">マイナー = 2</text>
+    <text x="275" y="286">修正 = 0</text>
+    <text x="370" y="286">予約</text>
+  </g>
+  <g font-size="12" fill="#333">
+    <text x="440" y="252">v4 の例: 04 20 00 00 → 4.2.0</text>
+    <text x="440" y="272">この例 (v2): 02 00 00 00 → 2.0.0</text>
+  </g>
+  <g font-size="12" fill="#333">
+    <text x="20" y="326">位置 24 の日時は 2 バイトずつ 6 個 (年、月、日、時、分、秒)。位置 68 の XYZ は s15Fixed16 が 3 個</text>
+    <text x="20" y="346">機器の属性は 8 バイト。ICC が決めているのは下位 32 ビット (この例は上位 32 ビットが 1)</text>
+    <text x="20" y="366">Profile ID は、フラグ・意図・ID の場所を 0 にしたプロファイル全体の MD5。0 なら未計算</text>
+    <text x="20" y="386">PCS は、色をやりとりする中間の色空間 (XYZ か Lab)</text>
+  </g>
+</svg>

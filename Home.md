@@ -46,6 +46,7 @@ Composer を使わない場合は、IO_ICC と IO_Bit のディレクトリを i
 | [利用方](https://github.com/yoya/IO_ICC/wiki/Usage) | ヘッダとタグを読む・編集して書き出すコード例 |
 | [サンプル一覧](https://github.com/yoya/IO_ICC/wiki/Samples) | `sample/` のスクリプト (iccdump, iccedit, iccdeltags, iccgbr など) の使い方 |
 | [機能](https://github.com/yoya/IO_ICC/wiki/API) | クラスごとのプロパティとメソッドの一覧 |
+| [ICC プロファイル形式](https://github.com/yoya/IO_ICC/wiki/Format) | ICC プロファイルの構造の解説 (入門から実務まで、図付き) |
 
 # テスト
 
