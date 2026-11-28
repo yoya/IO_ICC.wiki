@@ -48,6 +48,19 @@ Composer を使わない場合は、IO_ICC と IO_Bit のディレクトリを i
 | [機能](https://github.com/yoya/IO_ICC/wiki/API) | クラスごとのプロパティとメソッドの一覧 |
 | [ICC プロファイル形式](https://github.com/yoya/IO_ICC/wiki/Format) | ICC プロファイルの構造の解説 (入門から実務まで、図付き) |
 
+# 関連ライブラリ
+
+| ライブラリ | 関係 |
+|---|---|
+| [IO_Bit](https://github.com/yoya/IO_Bit/wiki) | バイト・ビット単位で読み書きする土台のライブラリ |
+| [IO_ISOBMFF](https://github.com/yoya/IO_ISOBMFF/wiki) | colr box の ICC プロファイルを IO_ICC で読む |
+| [IO_JPEG](https://github.com/yoya/IO_JPEG/wiki) | JPEG の APP2 に ICC プロファイルが入る |
+| [IO_PNG](https://github.com/yoya/IO_PNG/wiki) | PNG の iCCP チャンクに (zlib で圧縮した) ICC プロファイルが入る |
+| [IO_WebP](https://github.com/yoya/IO_WebP/wiki) | WebP の ICCP チャンクに ICC プロファイルが入る |
+| [IO_JPEG2000](https://github.com/yoya/IO_JPEG2000/wiki) | JP2 の colr box に ICC プロファイルが入る |
+
+ほかの画像の形式: [IO_JPEGXR](https://github.com/yoya/IO_JPEGXR/wiki), [IO_GIF](https://github.com/yoya/IO_GIF/wiki), [IO_TIFF](https://github.com/yoya/IO_TIFF/wiki), [IO_HEIF](https://github.com/yoya/IO_HEIF/wiki), [IO_AVIF](https://github.com/yoya/IO_AVIF/wiki), [IO_Exif](https://github.com/yoya/IO_Exif/wiki)。IO_* の全体は [IO_Bit の Wiki](https://github.com/yoya/IO_Bit/wiki) の一覧にあります。
+
 # テスト
 
 ```
