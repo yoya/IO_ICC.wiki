@@ -18,6 +18,19 @@
 | `IO_ICC_Exception` | IO_ICC の例外 |
 | `IO_Bit` (別パッケージ) | バイト・ビット単位の読み書き |
 
+```mermaid
+flowchart LR
+    ICC["IO_ICC<br>_header, _tagTable"] -- "_tags[]" --> TAG["IO_ICC_Tag<br>signature, type, content"]
+    TAG -- "parseTagContent()<br>(呼ばれたときだけ)" --> MK["IO_ICC_Type::makeType()<br>$typeMap でタグ型からクラスを引く"]
+    MK --> T["IO_ICC_Type_Curve, _XYZ, _MLUC, _MFAB など 14 種<br>(IO_ICC_Type_Base の派生)"]
+    T -. "tag プロパティに入る" .-> TAG
+    T -- "mAB / mBA の中のカーブ" --> MK
+    ED["IO_ICC_Editor"] -- 継承 --> ICC
+    IB["IO_ICC_Bit"] -- 継承 --> BIT["IO_Bit"]
+```
+
+タグの中身は、必要になるまでバイト列 (`content`) のままです。mAB / mBA は、中のカーブ (`curv`, `para`) を同じ `makeType()` で作ります。
+
 ## ヘッダ (`_header`)
 
 | キー | 内容 |
