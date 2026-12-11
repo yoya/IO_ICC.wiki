@@ -340,6 +340,21 @@ APP2 の長さ `0b f8` (3064) は、長さの 2 バイト、識別子と番号�
 
 そのほかの制限は [[設計|Design]] の「既知の制限」にあります。
 
+## 赤と緑の TRC が同じオフセットを指す
+
+ICC のタグ表は「タグシグネチャ、データ位置、バイト数」の組。`v2-rgb.icc` では `rTRC` と `gTRC` のレコードが同じガンマ曲線のデータを共有し、`bTRC` は 4 点を持つ別の曲線を指す。タグ数を数えても、ユニークなデータブロックの個数にはならない。
+
+赤だけを変える編集で共有先に直接書き込むと、緑の伝達曲線も同時に変わる。赤だけに適用するにはデータを別領域に置き、赤のレコードの offset と size を更新する。タグ表の `rTRC` は用途、参照先頭の `curv` はデータ型を識別するシグネチャである。
+
+```mermaid
+flowchart TD
+R["rTRC"] --> X["共有のガンマ曲線"]
+G["gTRC"] --> X
+B["bTRC"] --> Y["4 点の別曲線"]
+```
+
+[テストデータ生成コード](https://github.com/yoya/IO_ICC/blob/master/tests/data/make.php) · [テストの期待値](https://github.com/yoya/IO_ICC/blob/master/tests/run.php)
+
 ## 仕様
 
 - [ICC の仕様の一覧](https://www.color.org/icc_specs2.xalter) (ICC.1:2022、版 4.4 と、v2 の仕様への案内)
